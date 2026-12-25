@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }} — {{ site.title | escape }}</title>
   <meta name="description" content="{{ page.excerpt | strip_html | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title | escape }} — {{ site.title | escape }}">
+  <meta property="og:description" content="{{ page.excerpt | strip_html | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {% if page.image %}
+  <meta property="og:image" content="{{ page.image | prepend: '/images/' | absolute_url }}">
+  <meta property="og:image:alt" content="Kyle Archie">
+  {% endif %}
+  <meta name="twitter:card" content="summary">
   <link rel="canonical" href="{{ page.url | prepend: site.baseurl | prepend: site.url }}">
   <link rel="icon" href="{{ '/images/favicon.ico' | prepend: site.baseurl }}">
   <link rel="stylesheet" href="{{ '/css/personal.css' | prepend: site.baseurl }}">
