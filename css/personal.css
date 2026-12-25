@@ -483,27 +483,7 @@ h1{
   .career-mark img { height: 70px; }
 }
 
-.slokie-demo {
-  margin: 1.25rem 0 0;
-}
-.slokie-demo video {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: contain;
-  background: #101b2d;
-  border-radius: 12px;
-}
-.slokie-demo figcaption {
-  margin: 0.55rem 0 0;
-  font-size: 0.9rem;
-}
-.evidence-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem 1.2rem;
-  margin-top: 0.75rem;
-}
+
 .career-projects {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin-bottom: 1.5rem;
