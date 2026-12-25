@@ -9,7 +9,7 @@ background-image: slokie-tall.png
 
 <hr />
 
-**The first chapter: personalized children’s books.** This page preserves the story of Slokie’s original book business, launched in May 2022. I’m now preparing a new chapter focused on [school bus operations]({{ '/#work' | prepend: site.baseurl }}). I also hope to rebuild the book software on an independent platform and reopen ordering in the future; no reopening date has been announced.
+**The first chapter: personalized children’s books.** This page preserves the story of Slokie’s original book business, launched in May 2022. Slokie’s [school bus route planning product](https://slokie.com/) is now in early access. The [public product tour](https://slokie.com/marketing/slokie-product-tour.mp4) uses a synthetic school district. The book business is archived here.
 
 <hr />
 

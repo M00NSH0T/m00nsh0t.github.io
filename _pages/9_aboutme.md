@@ -11,17 +11,21 @@ I’ve spent my career moving between hands-on engineering and the responsibilit
 
 I enjoy the whole process: figuring out what needs to change, building a useful model of the problem, writing the software, and working with the people who will use it.
 
-## What I’m building next
+## What I’m building
 
-I’m preparing to relaunch [Slokie](https://slokie.com) with a focus on **school bus operations**. It brings together interests that have followed me across several roles: transportation planning, scheduling, resource allocation, and the practical use of software to improve daily work.
+[Slokie Route Optimizer](https://slokie.com/) is in early access. I’m building it for school transportation teams that need to plan across schedules and vehicle constraints and inspect exceptions before dispatch. The [public product tour](https://slokie.com/marketing/slokie-product-tour.mp4) follows a synthetic school district through its route map, chained bus days, and dispatch board.
 
-Slokie began with personalized children’s books and grew to include other AI products. School bus operations are the focus of its next chapter. I also hope to revisit the book software and bring ordering back through an independent platform. That remains a future project, with no reopening date announced.
+I apply the same discipline to AI agents. I define the decision and its constraints, give each agent a bounded assignment, compare the outputs against acceptance criteria, and make clear who owns the final decision. I’ve demonstrated that process with a team of Claude, Codex, and Cursor agents using public evidence and synthetic scenarios.
+
+Slokie began with [personalized children’s books](/slokie/).
 
 ## Experience that shapes my work
 
 ### Operations research in public service
 
 **NYC Department of Correction · Assistant Commissioner of Operations Research**
+
+The [NYC Board of Correction’s March 2026 meeting minutes](https://www.nyc.gov/assets/boc/downloads/pdf/Meetings/2026/minutes-20260310.pdf#page=1) list me in this role.
 
 In this role, I’ve led a team of data scientists, computer scientists, and operations researchers working on safety, logistics, and resource allocation. The work combines predictive modeling, optimization, and simulation with the realities of a large, continuously operating public agency.
 
@@ -90,7 +94,7 @@ At Cornell, I also led the mechanical team for the Autonomous Underwater Vehicle
 <details class="earlier-story" markdown="1">
 <summary>Earlier reflections: the longer story</summary>
 
-*This essay was written before my public-service role and the upcoming Slokie relaunch. References to “today” reflect that period.*
+*This essay was written before my public-service role and Slokie’s routing product. References to “today” reflect that period.*
 
 <hr />
 Modeling and Simulation Expert with extensive Machine Learning experience, particularly in computer vision, reinforcement learning, time-series prediction, and generative AI
