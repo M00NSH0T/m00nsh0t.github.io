@@ -9,7 +9,7 @@ background-image: slokie-tall.png
 
 <hr />
 
-**The first chapter: personalized children’s books.** This page preserves the story of Slokie’s original book business, launched in May 2022. Slokie’s [school bus route planning product](https://slokie.com/) is now in early access. The [public product tour](https://slokie.com/marketing/slokie-product-tour.mp4) uses a synthetic school district. The book business is archived here.
+**The first chapter: personalized children’s books.** This page preserves the story of Slokie’s original book business, launched in May 2022. The book business is archived here.
 
 <hr />
 
@@ -19,5 +19,5 @@ I was also working on another project at the time, which was a sort of AI coach 
 
 I spent the next year iterating on the code, and learning how to properly deploy this on Google Cloud Platform so that I could keep costs down while ensuring reliability and quality. The cloud architecture piece of this was actually pretty tricky. I also had to write an actual book to use this technology on, as well as find an illustrator for the background art. Oh yeah, and the million other things associated with starting a new business, such as incorporating, getting insurance, setting up marketing campaigns, and figuring out ways to drive organic traffic to the store. 
 
-In May 2022, I launched [Slokie.com](https://slokie.com).
+The original bookstore launched in May 2022.
 

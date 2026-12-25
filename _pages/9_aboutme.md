@@ -11,13 +11,9 @@ I’ve spent my career moving between hands-on engineering and the responsibilit
 
 I enjoy the whole process: figuring out what needs to change, building a useful model of the problem, writing the software, and working with the people who will use it.
 
-## What I’m building
+## How I work with AI agents
 
-[Slokie Route Optimizer](https://slokie.com/) is in early access. I’m building it for school transportation teams that need to plan across schedules and vehicle constraints and inspect exceptions before dispatch. The [public product tour](https://slokie.com/marketing/slokie-product-tour.mp4) follows a synthetic school district through its route map, chained bus days, and dispatch board.
-
-I apply the same discipline to AI agents. I define the decision and its constraints, give each agent a bounded assignment, compare the outputs against acceptance criteria, and make clear who owns the final decision. I’ve demonstrated that process with a team of Claude, Codex, and Cursor agents using public evidence and synthetic scenarios.
-
-Slokie began with [personalized children’s books](/slokie/).
+I define the decision and its constraints, give each agent a bounded assignment, compare the outputs against acceptance criteria, and make clear who owns the final decision. I’ve demonstrated that process with Claude, Codex, and Cursor using public evidence and synthetic scenarios.
 
 ## Experience that shapes my work
 
@@ -94,7 +90,7 @@ At Cornell, I also led the mechanical team for the Autonomous Underwater Vehicle
 <details class="earlier-story" markdown="1">
 <summary>Earlier reflections: the longer story</summary>
 
-*This essay was written before my public-service role and Slokie’s routing product. References to “today” reflect that period.*
+*This essay was written before my public-service role. References to “today” reflect that period.*
 
 <hr />
 Modeling and Simulation Expert with extensive Machine Learning experience, particularly in computer vision, reinforcement learning, time-series prediction, and generative AI
@@ -153,8 +149,8 @@ My third project was to build a platform that can generate personalized children
 
 ### Founding Slokie
 {% include post_picwrap.html pos="right" src="/images/slokie-original.png" %}
-By 2021, I'd started working on this idea full-time. I wanted to avoid the mistakes I'd make with Varna, so I focused this business on making the core processes and infrastructure as automated and scalable as possible. I wrote two books, hired an artist to create the background art, learned how to use cloudless architecture to host a scalable machine learning-powered system, built and deployed said system, experimented with multiple printing vendors' APIs, sampled their finished products, and incorporated [Slokie LLC](https://slokie.com). The store is currently live and taking orders. It is almost entirely automated, so I'm starting to explore options for a new project while I revisit some of my old ones and decide what's next.
+By 2021, I'd started working on this idea full-time. I wanted to avoid the mistakes I'd make with Varna, so I focused this business on making the core processes and infrastructure as automated and scalable as possible. I wrote two books, hired an artist to create the background art, learned how to use cloudless architecture to host a scalable machine learning-powered system, built and deployed said system, experimented with multiple printing vendors' APIs, sampled their finished products, and incorporated Slokie LLC. At the time, the store was live and taking orders. It is almost entirely automated, so I'm starting to explore options for a new project while I revisit some of my old ones and decide what's next.
 
-If you have a project that you think I'd be a good fit for, then please [reach out](https://slokie.com/pages/contact). I'm open to anything that involves using Machine Learning in a cool new way.
+
 
 </details>
