@@ -1,0 +1,28 @@
+---
+layout: project
+title: Red Queen
+permalink: /red-queen/
+theme: redqueen
+category: Research systems · Experimental design
+excerpt: A portfolio research system that generates trading ideas, tests them against a benchmark, and tracks qualifying ideas in paper portfolios.
+---
+<section class="project-panel" aria-labelledby="queen-demo">
+  <div class="panel-title"><div><p class="project-kicker">Synthetic sensitivity check</p><h2 id="queen-demo">When costs flip the result</h2></div><span class="project-tag">Illustrative values</span></div>
+  <p>Keep the benchmark and the underlying returns fixed. Change the trading-cost assumption and compare the net result.</p>
+  <div class="cost-chart" aria-hidden="true">
+    <div><span>Baseline</span><div class="cost-track"><i class="cost-gain"></i></div><strong>+15 bps</strong></div>
+    <div><span>Higher cost</span><div class="cost-track"><i class="cost-loss"></i></div><strong>−15 bps</strong></div>
+  </div>
+  <table class="comparison">
+    <thead><tr><th scope="col">Scenario</th><th scope="col">Cost assumption</th><th scope="col">Net vs. benchmark</th><th scope="col">Next step</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Baseline</th><td>5 bps</td><td class="positive">+15 bps</td><td>Review the assumptions</td></tr>
+      <tr><th scope="row">Higher cost</th><td>20 bps</td><td class="negative">−15 bps</td><td>Hold for review</td></tr>
+    </tbody>
+  </table>
+  <p class="project-note">Invented values from a portfolio demonstration. The public project page reports its paper results separately.</p>
+</section>
+<div class="project-columns">
+  <section><h2>Make ideas earn a paper test</h2><p>Language models help propose ideas and build test tooling. Historical tests use information available at the time, account for costs, and compare results with VOO. Qualifying ideas are tracked with simulated fills.</p></section>
+  <section><h2>Make the limits visible</h2><p>The public record is short and shows strategies that currently pass. Those selection and execution limits matter when evaluating any apparent edge.</p><a class="project-button" href="https://redqueen.slokie.com/">View the public research page ↗</a></section>
+</div>

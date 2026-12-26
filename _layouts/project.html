@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} — Kyle Archie</title>
+  <meta name="description" content="{{ page.excerpt | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title | escape }} — Kyle Archie">
+  <meta property="og:description" content="{{ page.excerpt | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/css/personal.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/css/project-pages.css' | relative_url }}">
+  <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}">
+</head>
+<body class="project-page {{ page.theme | escape }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Kyle Archie home">Kyle Archie<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="{{ '/#projects' | relative_url }}">Projects</a>
+      <a href="{{ '/aboutme/' | relative_url }}">About</a>
+      <a href="mailto:kyle@kylearchie.com">Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <header class="project-hero">
+      <p class="project-kicker">{{ page.category | escape }}</p>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="project-deck">{{ page.excerpt | escape }}</p>
+    </header>
+    {{ content }}
+    <nav class="project-footer" aria-label="Other projects">
+      {% unless page.theme == 'ascend' %}<a href="{{ '/ascend/' | relative_url }}">Ascend ↗</a>{% endunless %}
+      {% unless page.theme == 'redqueen' %}<a href="{{ '/red-queen/' | relative_url }}">Red Queen ↗</a>{% endunless %}
+      {% unless page.theme == 'chef' %}<a href="{{ '/slokie-chef/' | relative_url }}">Slokie Chef ↗</a>{% endunless %}
+      <a href="{{ '/#projects' | relative_url }}">All projects</a>
+    </nav>
+  </main>
+  <footer class="site-footer wrap"><a class="wordmark" href="{{ '/' | relative_url }}">Kyle Archie<span>.</span></a><p>© {{ site.time | date: '%Y' }} Kyle Archie</p><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
