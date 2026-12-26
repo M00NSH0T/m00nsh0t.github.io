@@ -100,3 +100,9 @@
   .pipeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .comparison { font-size: 0.85rem; }
 }
+
+.project-capture { margin: 0 0 2.25rem; }
+.project-capture > a { display: block; border-radius: 1rem; overflow: hidden; background: var(--project-surface); border: 1px solid #8593a260; }
+.project-capture img { display: block; width: 100%; height: auto; }
+.project-capture figcaption { margin: 0.65rem 0 0; font-size: 0.92rem; }
+.project-capture figcaption a { margin-inline-start: 0.4rem; text-underline-offset: 0.18em; }
