@@ -22,7 +22,7 @@
   <header class="site-header wrap">
     <a class="wordmark" href="{{ '/' | prepend: site.baseurl }}" aria-label="Kyle Archie home">Kyle Archie<span aria-hidden="true">.</span></a>
     <nav aria-label="Main navigation">
-      <a href="#work">Projects</a>
+      <a href="#projects">Projects</a>
       <a href="{{ '/aboutme/' | relative_url }}">About</a>
       <a href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
     </nav>
@@ -34,7 +34,7 @@
         <h1 id="intro-title">Applied AI for<br><em>real operations.</em></h1>
         <p class="intro">I’m a systems engineer and operations research leader exploring applied AI architecture roles. I build tools that make decisions, constraints, and tradeoffs easier to inspect.</p>
         <p class="hero-focus">I use requirements, acceptance tests, and human review to coordinate the work of AI agents.</p>
-        <a class="button" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
+        <a class="button" href="#projects">Explore selected work <span aria-hidden="true">↘</span></a>
       </div>
       <figure class="portrait">
         <img src="{{ '/images/kyle-archie-navy.png' | prepend: site.baseurl }}" alt="Kyle Archie smiling, wearing a navy suit against a dark navy background" width="1024" height="1536" fetchpriority="high">
@@ -61,26 +61,22 @@
         <div class="experience" aria-label="Areas of experience"><span>Operations research</span><span>Systems engineering &amp; AI</span><span>Technical leadership</span></div>
       </div>
     </section>
-    <section class="archive-section wrap" aria-labelledby="archive-title">
+    <section id="projects" class="archive-section wrap" aria-labelledby="archive-title">
       <div class="archive-header"><div><span class="index">03 / PROJECTS</span><h2 id="archive-title">Ideas put into practice.</h2></div><p>New developments and earlier explorations.</p></div>
       <div class="project-gallery career-projects">
-        <article class="project-card"><div class="project-card-copy">
-          <h3>Ascend</h3>
-          <p>A local career agent I built to verify job postings, tailor application packets, and track employer confirmations. Each submission requires approval, and ambiguous outcomes stay visible for follow-up.</p>
-        </div></article>
-        <article class="project-card"><div class="project-card-copy">
-          <h3>Portfolio research</h3>
-          <p>I use a research workspace to compare investment ideas with a benchmark under consistent assumptions. A synthetic example in the interview shows how trading-cost assumptions can change a conclusion.</p>
-          <p>In a synthetic comparison, higher costs can reverse the result. That sends the assumptions back to an analyst for review.</p>
-        </div></article>
+        <a class="project-card" href="{{ '/ascend/' | relative_url }}"><div class="project-card-copy">
+          <span class="index">Agent workflows</span><h3>Ascend ↗</h3>
+          <p>Follow a fictional application from a verified posting to reviewed documents and employer confirmation.</p>
+        </div></a>
+        <a class="project-card" href="{{ '/red-queen/' | relative_url }}"><div class="project-card-copy">
+          <span class="index">Portfolio research</span><h3>Red Queen ↗</h3>
+          <p>See how a benchmark and trading-cost assumptions shape the decision to advance an idea to paper testing.</p>
+        </div></a>
+        <a class="project-card" href="{{ '/slokie-chef/' | relative_url }}"><div class="project-card-copy">
+          <span class="index">Meal planning</span><h3>Slokie Chef ↗</h3>
+          <p>See how an editable weekly plan turns household preferences and pantry inventory into a grocery list.</p>
+        </div></a>
       </div>
-      <article class="chef-feature" aria-labelledby="chef-title">
-        <div class="chef-feature-art"><img src="{{ '/images/slokie-chef-banner.png' | prepend: site.baseurl }}" width="1536" height="768" alt="Illustration for the Slokie Chef meal-planning project" loading="lazy"></div>
-        <div class="chef-feature-copy">
-          <h3 id="chef-title">Slokie Chef</h3>
-          <p>An earlier meal-planning project that turned household preferences, portions, and pantry inventory into an editable weekly plan.</p>
-        </div>
-      </article>
       <div class="project-gallery">
         <a class="project-card" href="{{ '/hurricanes/' | prepend: site.baseurl }}"><div class="project-art storm-art"><img src="{{ '/images/centered_2017152N14262_20171523.png' | prepend: site.baseurl }}" alt="Satellite imagery over a map from my hurricane forecasting project" width="230" height="231" loading="lazy"></div><div class="project-card-copy"><span class="index">MACHINE LEARNING</span><h3>Hurricane forecasting <span aria-hidden="true">↗</span></h3><p>Exploring storm-track prediction with satellite imagery and neural networks.</p></div></a>
         <a class="project-card" href="{{ '/hurricanes/#original-series' | prepend: site.baseurl }}"><div class="project-art engineering-art"><img src="{{ '/images/Slide9.JPG' | prepend: site.baseurl }}" alt="The engineering design process, illustrated in my video series" width="1280" height="720" loading="lazy"></div><div class="project-card-copy"><span class="index">ENGINEERING &amp; VIDEO</span><h3>From idea to prototype <span aria-hidden="true">↗</span></h3><p>A video series following the engineering process, from problem definition through testing.</p></div></a>
